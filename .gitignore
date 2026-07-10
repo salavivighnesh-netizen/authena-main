@@ -1,0 +1,23 @@
+# Environment & secrets
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs & temp
+*.log
+*.tmp
+*.cache
+
+# PHP / XAMPP
+vendor/
+node_modules/
